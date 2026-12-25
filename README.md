@@ -81,7 +81,7 @@ Gawr Gura（がうる・ぐら）三维模型资源仓库，包含源文件、�
 
 ### 官方链接
 
-- [YouTube](https://www.youtube.com/channel/UCoSrY_IQQVpmIRZ9Xf-y93g)
+- [YouTube](https://www.youtube.com/@GawrGura)
 - [X / Twitter](https://x.com/gawrgura)
 - [hololive 官方介绍页](https://hololive.hololivepro.com/talents/gawr-gura/)
 
